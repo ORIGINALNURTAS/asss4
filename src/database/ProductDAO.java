@@ -9,6 +9,7 @@ import java.util.List;
 public class ProductDAO {
 
 
+
     public void addClothing(Clothing c) {
         String sql = "INSERT INTO clothing(name, price, size, brand) VALUES (?,?,?,?)";
         Connection con = DatabaseConnection.getConnection();
