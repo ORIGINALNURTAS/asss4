@@ -4,8 +4,6 @@ package menu;
 import database.ProductDAO;
 import model.Clothing;
 import java.util.Scanner;
-
-
 public class StoreMenu implements Menu {
     private Scanner scanner = new Scanner(System.in);
     private ProductDAO dao = new ProductDAO();
