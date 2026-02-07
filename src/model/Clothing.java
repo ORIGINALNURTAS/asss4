@@ -8,7 +8,6 @@ public class Clothing {
     private String size;
     private String brand;
 
-
     public Clothing(int productId, String name, double price, String size, String brand) {
         this.productId = productId;
         this.name = name;

@@ -9,7 +9,6 @@ public class StoreMenu implements Menu {
     private ProductDAO dao = new ProductDAO();
 
 
-
     @Override
     public void start() {
         while (true) {
